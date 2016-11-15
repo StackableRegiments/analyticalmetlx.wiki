@@ -1,2 +1,2 @@
 [[User Manual]]
-- [[Guide: Canvas]]
+- [[Canvas]]
